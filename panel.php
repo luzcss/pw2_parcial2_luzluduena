@@ -13,7 +13,7 @@ require_once 'includes/header.php';
 require_once 'includes/nav.php';
 ?>
 
-<main style="max-width: 1000px; margin: 0 auto; padding: 20px;">
+<main class="main" style="max-width: 1000px; margin: 0 auto; padding: 20px;">
     <h2 style="text-align: center;">Mi Cuenta</h2>
     <p style="text-align: center; color: #555; margin-bottom: 30px;">
         Bienvenid@, <strong><?php echo htmlspecialchars($_SESSION['usuario_nombre']); ?></strong>. Has ingresado con éxito a COOLSWAG.
