@@ -120,7 +120,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['carrito'] = [];
 
             setFlash("¡Compra confirmada! Tu pedido #{$pedidoId} fue registrado con éxito.", 'exito');
-            header('Location: ' . BASE_URL . '/mis_pedidos.php');
+            header('Location: ' . BASE_URL . '/misPedidos.php');
             exit();
         } catch (Exception $e) {
             mysqli_rollback($conexion);
