@@ -15,12 +15,409 @@ header {
     }
     
 }
+
+
+.mainCarrito {
+    padding: 35px 20px;
+}
+
+.contenedorCarrito {
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.carritoVacio {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    padding: 40px 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.carritoVacio p {
+    color: #555;
+    margin: 0 0 20px;
+    font-size: 1rem;
+}
+
+.cajaTablaCarrito {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tablaCarrito {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin: 0 0 24px;
+}
+
+.celdaProducto {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fotoMini {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #eaeaea;
+    background-color: #f5f5f5;
+    flex-shrink: 0;
+}
+
+.nombreProductoCarrito {
+    font-weight: 600;
+    color: #111;
+}
+
+.cantidadCarrito {
+    display: inline-block;
+    background-color: #f2f2f2;
+    color: #222;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.subtotalCarrito {
+    font-weight: 600;
+    color: #111;
+}
+
+.formInline {
+    display: inline;
+}
+
+.tablaCarrito .botonQuitar {
+    background-color: #fdecea;
+    color: #8b1e24;
+    border: 1px solid #f5c2c7;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tablaCarrito .botonQuitar:hover {
+    background-color: #c62828;
+    color: #ffffff;
+    border-color: #c62828;
+}
+
+.filaTotal {
+    background-color: #fafafa;
+}
+
+.textoTotalCarrito {
+    text-align: right;
+    font-weight: 600;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.montoTotalCarrito {
+    font-weight: 700;
+    font-size: 1.18rem;
+    color: #111;
+}
+
+.pieCarrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.seguirComprando {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.seguirComprando:hover {
+    color: #111;
+    text-decoration: underline;
+}
+
+.accionesCarrito {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.botonVaciar {
+    background-color: #ffffff;
+    color: #8b1e24;
+    border: 1px solid #f5c2c7;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.botonVaciar:hover {
+    background-color: #fdecea;
+}
+
+.botonConfirmar {
+    background-color: #111;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.84rem;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.botonConfirmar:hover {
+    background-color: #3da896;
+}
+
+@media (max-width: 700px) {
+    .pieCarrito {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .seguirComprando {
+        text-align: center;
+    }
+
+    .accionesCarrito {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .accionesCarrito form,
+    .botonVaciar,
+    .botonConfirmar {
+        width: 100%;
+    }
+}
+
+.mainPedidos {
+    padding: 35px 20px;
+}
+
+.contenedorPedidos {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.tituloSeccion {
+    text-align: center;
+    margin-bottom: 28px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #82e0cf;
+}
+
+.pedidosVacio {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    padding: 40px 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.pedidosVacio p {
+    color: #555;
+    margin: 0 0 20px;
+    font-size: 1rem;
+}
+
+.botonTienda {
+    display: inline-block;
+    background-color: #111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.84rem;
+    letter-spacing: 0.7px;
+    transition: background-color 0.25s ease;
+}
+
+.botonTienda:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+.tarjetaPedido {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cabeceraPedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.infoPedido {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.numeroPedido {
+    font-size: 1.05rem;
+    color: #111;
+}
+
+.fechaPedido {
+    font-size: 0.84rem;
+    color: #777;
+}
+
+.estadoPedido {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    background-color: #111;
+    color: #82e0cf;
+}
+
+.estadoPendiente {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.estadoEnviado {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.estadoEntregado,
+.estadoPagado {
+    background-color: #e6f7f3;
+    color: #15574b;
+}
+
+.estadoCancelado {
+    background-color: #fdecea;
+    color: #8b1e24;
+}
+
+.listaItemsPedido {
+    list-style: none;
+    margin: 14px 0;
+    padding: 0;
+}
+
+.itemPedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ececec;
+    font-size: 0.93rem;
+}
+
+.itemPedido:last-child {
+    border-bottom: none;
+}
+
+.nombreZapa {
+    color: #222;
+    font-weight: 500;
+}
+
+.cantidadZapa {
+    display: inline-block;
+    background-color: #f2f2f2;
+    color: #444;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 4px;
+    margin-left: 6px;
+    font-size: 0.8rem;
+}
+
+.precioUnitario {
+    color: #666;
+    font-size: 0.88rem;
+    white-space: nowrap;
+}
+
+.piePedido {
+    display: flex;
+    justify-content: flex-end;
+    align-items: baseline;
+    gap: 10px;
+    padding-top: 14px;
+    border-top: 1px solid #eeeeee;
+}
+
+.textoTotal {
+    font-size: 0.88rem;
+    color: #666;
+}
+
+.montoTotal {
+    font-size: 1.15rem;
+    color: #111;
+}
+
+@media (max-width: 600px) {
+    .tarjetaPedido {
+        padding: 16px;
+    }
+
+    .itemPedido {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+}
+
 .main {
     margin: 0 auto;
     display: block;
     text-align: center;
     width: 100%;
-    height: 70vh;
+    max-height: none !important;
+    flex: 1 0 auto;
+    align-items: flex-start;
     p {
     font-family: "Montserrat", sans-serif;
     font-optical-sizing: auto;
@@ -42,6 +439,70 @@ h2 {
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
+}
+
+
+.mainPerfil {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.cajaPerfil {
+    max-width: 520px;
+}
+
+.rolPerfil {
+    text-align: center;
+    margin: -8px 0 24px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.etiquetaRol {
+    display: inline-block;
+    background-color: #111;
+    color: #82e0cf;
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-left: 6px;
+}
+
+.tituloPerfil {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #111;
+    margin: 0 0 16px;
+}
+
+.lineaPerfil {
+    border: none;
+    border-top: 1px solid #eaeaea;
+    margin: 28px 0;
+}
+
+.grupoInput {
+    margin-bottom: 18px;
+}
+
+.alertaError {
+    background-color: #fdecea;
+    color: #8b1e24;
+    border: 1px solid #f5c2c7;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 0.92rem;
+}
+
+.alertaError ul {
+    margin: 0;
+    padding-left: 20px;
 }
 
 .contenedorProdu {
@@ -182,7 +643,7 @@ nav a:hover {
     background-color: #444;
 }
 
-/*PANEL*/
+
 .contenedorDashboard {
     display: flex;
     justify-content: center;
@@ -265,7 +726,6 @@ nav a:hover {
     border-bottom: none;
 }
 
-/*REGISTRO*/
 
 .formularioConte {
     background-color: #ffffff;
@@ -321,8 +781,14 @@ nav a:hover {
     border-color: #82e0cf;
     outline: none;
 }
-
+footer {
+    position: static;
+    bottom: auto !important;
+    flex-shrink: 0;
+    margin-top: 40px;
+}
 .btnFormulario {
+    
     background-color: #111;
     color: white;
     border: none;

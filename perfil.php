@@ -24,7 +24,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         if (empty($errores)) {
-         
             $stmt = mysqli_prepare($conexion, "SELECT id FROM usuarios WHERE email = ? AND id != ? LIMIT 1");
             mysqli_stmt_bind_param($stmt, "si", $email, $usuarioId);
             mysqli_stmt_execute($stmt);
@@ -89,50 +88,66 @@ require_once __DIR__ . '/includes/header.php';
 require_once __DIR__ . '/includes/nav.php';
 ?>
 
-<section class="formulario-box">
-    <h2>Mi Perfil</h2>
-    <p>Rol actual: <strong><?php echo htmlspecialchars($_SESSION['usuario_rol'], ENT_QUOTES, 'UTF-8'); ?></strong></p>
+<main class="main mainPerfil">
+    <section class="formularioConte cajaPerfil">
+        <h2>Mi Perfil</h2>
 
-    <?php if (!empty($errores)): ?>
-        <div class="alerta alerta-error">
-            <ul>
-                <?php foreach ($errores as $err): ?>
-                    <li><?php echo htmlspecialchars($err, ENT_QUOTES, 'UTF-8'); ?></li>
-                <?php endforeach; ?>
-            </ul>
-        </div>
-    <?php endif; ?>
+        <p class="rolPerfil">
+            Rol actual:
+            <span class="etiquetaRol"><?php echo htmlspecialchars($_SESSION['usuario_rol'] ?? 'usuario', ENT_QUOTES, 'UTF-8'); ?></span>
+        </p>
 
-    <h3>Datos Personales</h3>
-    <form method="POST" action="<?php echo BASE_URL; ?>/perfil.php">
-        <input type="hidden" name="accion" value="datos">
+        <?php if (!empty($errores)): ?>
+            <div class="alertaError">
+                <ul>
+                    <?php foreach ($errores as $err): ?>
+                        <li><?php echo htmlspecialchars($err, ENT_QUOTES, 'UTF-8'); ?></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        <?php endif; ?>
 
-        <label for="nombre">Nombre completo</label>
-        <input type="text" id="nombre" name="nombre" value="<?php echo htmlspecialchars($nombre, ENT_QUOTES, 'UTF-8'); ?>" required>
+        <h3 class="tituloPerfil">Datos Personales</h3>
+        <form method="POST" action="<?php echo BASE_URL; ?>/perfil.php" class="formuEstilo">
+            <input type="hidden" name="accion" value="datos">
 
-        <label for="email">Correo electrónico</label>
-        <input type="email" id="email" name="email" value="<?php echo htmlspecialchars($email, ENT_QUOTES, 'UTF-8'); ?>" required>
+            <div class="grupoInput">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" value="<?php echo htmlspecialchars($nombre, ENT_QUOTES, 'UTF-8'); ?>" required>
+            </div>
 
-        <button type="submit">Guardar Cambios</button>
-    </form>
+            <div class="grupoInput">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" value="<?php echo htmlspecialchars($email, ENT_QUOTES, 'UTF-8'); ?>" required>
+            </div>
 
-    <hr>
+            <button type="submit" class="btnFormulario">Guardar Cambios</button>
+        </form>
 
-    <h3>Cambiar Contraseña</h3>
-    <form method="POST" action="<?php echo BASE_URL; ?>/perfil.php">
-        <input type="hidden" name="accion" value="password">
+        <hr class="lineaPerfil">
 
-        <label for="password_actual">Contraseña actual</label>
-        <input type="password" id="password_actual" name="password_actual" required>
+        <h3 class="tituloPerfil">Cambiar Contraseña</h3>
+        <form method="POST" action="<?php echo BASE_URL; ?>/perfil.php" class="formuEstilo">
+            <input type="hidden" name="accion" value="password">
 
-        <label for="password_nueva">Nueva contraseña</label>
-        <input type="password" id="password_nueva" name="password_nueva" required>
+            <div class="grupoInput">
+                <label for="password_actual">Contraseña actual</label>
+                <input type="password" id="password_actual" name="password_actual" required>
+            </div>
 
-        <label for="password_nueva2">Repetir nueva contraseña</label>
-        <input type="password" id="password_nueva2" name="password_nueva2" required>
+            <div class="grupoInput">
+                <label for="password_nueva">Nueva contraseña</label>
+                <input type="password" id="password_nueva" name="password_nueva" required>
+            </div>
 
-        <button type="submit">Actualizar Contraseña</button>
-    </form>
-</section>
+            <div class="grupoInput">
+                <label for="password_nueva2">Repetir nueva contraseña</label>
+                <input type="password" id="password_nueva2" name="password_nueva2" required>
+            </div>
+
+            <button type="submit" class="btnFormulario">Actualizar Contraseña</button>
+        </form>
+    </section>
+</main>
 
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

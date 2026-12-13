@@ -9,7 +9,7 @@ $cantidadCarrito = function_exists('contarItemsCarrito') ? contarItemsCarrito() 
         <a href="<?php echo BASE_URL; ?>/carrito.php">
             Carrito<?php echo $cantidadCarrito > 0 ? " ({$cantidadCarrito})" : ''; ?>
         </a>
-        <a href="<?php echo BASE_URL; ?>/mis_pedidos.php">Mis Pedidos</a>
+        <a href="<?php echo BASE_URL; ?>/misPedidos.php">Mis Pedidos</a>
         <a href="<?php echo BASE_URL; ?>/perfil.php">Mi Perfil</a>
 
         <?php if (($_SESSION['usuario_rol'] ?? '') === 'admin'): ?>
