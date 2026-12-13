@@ -21,9 +21,9 @@ if ($esLocal) {
         require_once $archivoProd;
     } else {
         $servidor  = "sql101.infinityfree.com";
-        $usuario   = "TU_USUARIO_INFINITYFREE";
-        $password  = "TU_PASSWORD_INFINITYFREE";
-        $baseDatos = "TU_BD_INFINITYFREE";
+        $usuario   = "if0_43435096";
+        $password  = "";
+        $baseDatos = "if0_43435096_XXX";
     }
 }
 
